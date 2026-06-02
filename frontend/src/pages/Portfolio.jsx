@@ -6,17 +6,17 @@ import ServicesSection from '../components/ServicesSection';
 import AIArchitectureSection from '../components/AIArchitectureSection';
 import IndustrySolutionsSection from '../components/IndustrySolutionsSection';
 import FeaturedProjectsSection from '../components/FeaturedProjectsSection';
-import TechStackSection from '../components/TechStackSection';
+import BusinessImpactSection from '../components/BusinessImpactSection';
+import TechnologyEcosystemSection from '../components/TechnologyEcosystemSection';
 import WorkProcessSection from '../components/WorkProcessSection';
 import ContactSection from '../components/ContactSection';
 import FinalCTASection from '../components/FinalCTASection';
 import Footer from '../components/Footer';
+import AIAssistant from '../components/AIAssistant';
 
 const Portfolio = () => {
   useEffect(() => {
-    // Smooth scroll behavior
     document.documentElement.style.scrollBehavior = 'smooth';
-    
     return () => {
       document.documentElement.style.scrollBehavior = 'auto';
     };
@@ -31,11 +31,13 @@ const Portfolio = () => {
       <AIArchitectureSection />
       <IndustrySolutionsSection />
       <FeaturedProjectsSection />
-      <TechStackSection />
+      <BusinessImpactSection />
+      <TechnologyEcosystemSection />
       <WorkProcessSection />
       <ContactSection />
       <FinalCTASection />
       <Footer />
+      <AIAssistant />
     </div>
   );
 };

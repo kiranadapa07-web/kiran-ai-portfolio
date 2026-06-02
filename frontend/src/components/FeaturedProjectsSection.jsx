@@ -128,13 +128,20 @@ const FeaturedProjectsSection = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-20"
         >
+          <div className="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-500/20 mb-6">
+            <span className="text-blue-400 text-sm font-medium uppercase tracking-wider">Real-World Results</span>
+          </div>
           <h2 
             className="text-5xl md:text-6xl font-bold text-white mb-6"
             style={{ fontFamily: 'Space Grotesk, sans-serif' }}
+            data-testid="case-studies-title"
           >
-            Featured Projects
+            Case Studies
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-transparent via-blue-500 to-transparent mx-auto" />
+          <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+            Each project follows a clear path: identify the problem, design the AI solution, automate the workflow, deliver business impact.
+          </p>
+          <div className="w-24 h-1 bg-gradient-to-r from-transparent via-blue-500 to-transparent mx-auto mt-6" />
         </motion.div>
 
         <div className="space-y-6">

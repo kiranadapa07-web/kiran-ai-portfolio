@@ -15,10 +15,10 @@ const Header = () => {
   }, []);
 
   const navItems = [
-    { name: 'About', href: '#about' },
     { name: 'Services', href: '#services' },
-    { name: 'Projects', href: '#projects' },
-    { name: 'Tech Stack', href: '#tech' },
+    { name: 'Solutions', href: '#solutions' },
+    { name: 'Case Studies', href: '#projects' },
+    { name: 'Impact', href: '#impact' },
     { name: 'Contact', href: '#contact' },
   ];
 
