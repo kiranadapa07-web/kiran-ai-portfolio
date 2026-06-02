@@ -1,0 +1,43 @@
+import React, { useEffect } from 'react';
+import Header from '../components/Header';
+import HeroSection from '../components/HeroSection';
+import AboutSection from '../components/AboutSection';
+import ServicesSection from '../components/ServicesSection';
+import AIArchitectureSection from '../components/AIArchitectureSection';
+import IndustrySolutionsSection from '../components/IndustrySolutionsSection';
+import FeaturedProjectsSection from '../components/FeaturedProjectsSection';
+import TechStackSection from '../components/TechStackSection';
+import WorkProcessSection from '../components/WorkProcessSection';
+import ContactSection from '../components/ContactSection';
+import FinalCTASection from '../components/FinalCTASection';
+import Footer from '../components/Footer';
+
+const Portfolio = () => {
+  useEffect(() => {
+    // Smooth scroll behavior
+    document.documentElement.style.scrollBehavior = 'smooth';
+    
+    return () => {
+      document.documentElement.style.scrollBehavior = 'auto';
+    };
+  }, []);
+
+  return (
+    <div className="relative min-h-screen bg-[#0A0A0A] text-white overflow-x-hidden">
+      <Header />
+      <HeroSection />
+      <AboutSection />
+      <ServicesSection />
+      <AIArchitectureSection />
+      <IndustrySolutionsSection />
+      <FeaturedProjectsSection />
+      <TechStackSection />
+      <WorkProcessSection />
+      <ContactSection />
+      <FinalCTASection />
+      <Footer />
+    </div>
+  );
+};
+
+export default Portfolio;
